@@ -31,12 +31,10 @@
 
   Maintenance release.
   
-  batch runner now follows the same pattern as the other published apps.
+  Batch Runner now follows the same source pattern as the other published apps.
 
 
-                                    -=-
-
-Batch Runner 0.9.15
+0.9.15
 
     +   Added "Reveal In Explorer" to context menu of command lists, so you can
         get directly to the exe/bat/(other allowed executable) directly.
@@ -46,8 +44,13 @@ Batch Runner 0.9.15
 
     *   Minor adjustments to the list edit window.
 
+
+                                    -=-
+
     ~   Batch Runner Pro and Batch Runner Free are DEPRECATED.
         Now there is only Batch Runner, which has the best of both.
+
+                                    -=-
 
 
 
