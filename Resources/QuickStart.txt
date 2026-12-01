@@ -1,0 +1,70 @@
+
+     #####    ###     ##  ### ########             ###     ##  ###    ###TM
+   #######  #######   ####### ########           #######   #######  #######
+  ###      ###   ###  ###         ###           ###   ###  ###     ###   ##
+  ##       ##     ##  ##         ###            ##     ##  ##      ##    ##
+  ###      ###   ###  ##       ###              ###   ###  ##      ###   ##
+   #######  #######   ##      ########    ###    #######   ##        ######
+     #####    ###     ##      ########    ###      ###     ##           ###
+                                                                     #####
+
+	Welcome to Batch Runner.
+	Run multiple programs in a batch..
+
+
+	Quick Start:
+
+        Drop Batch Runner.exe somewhere.
+        You're done.
+
+
+    Portable install..
+
+		Automatic version:
+
+
+			Drop Batch Runner.exe somewhere & run it with the "portable"
+			switch:
+
+				C:\path\to\Batch Runner.exe portable
+
+			If you do Win+R to get the Run dialog, drag Batch Runner.exe
+			into it and then type " portable" (no quotes), hit <enter>
+
+
+		Manual Version:
+
+			Drop Batch Runner.exe somewhere & run it if you haven't already.
+
+			Copy/Move your Batch Runner.ini next to Batch Runner.exe
+
+			Your ini file will be in your home folder..
+
+			2000/XP/etc..
+
+				c:\Documents And Settings\<Your UserName>\Application Data\corz\Batch Runner
+
+			Vista/Win7/8/11/etc..
+
+				C:\Users\<YourUserName>\AppData\Roaming\corz\Batch Runner\
+
+			You're done.
+
+
+			Any time you need a portable install, simply copy exe + ini to
+			wherever you need. If Batch Runner senses an ini file next to it,
+			it switches to portable mode, and uses the local ini file.
+
+			Batch Runner doesn't use the system registry for anything.
+
+
+	For (loads) more information, see here..
+
+		http://corz.org/windows/software/batch-runner/
+
+
+	Have fun!
+
+	;o) 
+
+	batch-runner-pro at corz dot org
